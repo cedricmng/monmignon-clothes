@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Monmignon clothes — Drop Rentrée</title>
+  <meta name="description" content="Monmignon clothes — vestes streetwear. Drop rentrée, 65 €. Tailles S à XL.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a class="brand" href="#"><span class="brand-mark">Monmignon</span><span class="brand-sub">clothes</span></a>
+      <nav class="nav">
+        <a href="#new">Nouveautés</a>
+        <a href="#collection">Collection</a>
+        <a href="#contact">Contact</a>
+        <button class="cart-btn" id="openCart" aria-label="Ouvrir le panier">
+          <span class="cart-icon">🛒</span><span class="cart-count" id="cartCount">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="new">
+      <div class="slider" data-autoplay="true" data-interval="4200">
+        <div class="slides">
+          <div class="slide"><img src="assets/white-camel.jpg" alt="Veste blanche à col camel"></div>
+          <div class="slide"><img src="assets/hoodie-brown.jpg" alt="Veste à capuche Brown"></div>
+          <div class="slide"><img src="assets/khaki.jpg" alt="Veste kaki"></div>
+          <div class="slide"><img src="assets/black.jpg" alt="Veste noire"></div>
+          <div class="slide"><img src="assets/beige.jpg" alt="Veste beige"></div>
+          <div class="slide"><img src="assets/khaki-arme.jpg" alt="Veste kaki armé"></div>
+        </div>
+        <button class="ctrl prev" aria-label="Précédent">‹</button>
+        <button class="ctrl next" aria-label="Suivant">›</button>
+        <div class="dots" aria-hidden="true"></div>
+      </div>
+      <div class="hero-overlay container">
+        <p class="eyebrow">Drop rentrée</p>
+        <h1 class="display">Vestes streetwear</h1>
+        <p class="price-line">Prix unique <strong>65&nbsp;€</strong> — S / M / L / XL</p>
+        <a class="btn btn-primary" href="#collection">Voir la collection</a>
+      </div>
+    </section>
+
+    <!-- Product grid -->
+    <section id="collection" class="collection container">
+      <div class="section-head">
+        <h2 class="section-title">Collection</h2>
+        <p class="muted">Photos réelles. Stock limité.</p>
+      </div>
+      <div class="grid">
+        <!-- Each card has a size selector + Add to cart -->
+        <article class="card" data-id="hoodie-brown" data-name="Veste à capuche Brown" data-img="assets/hoodie-brown.jpg">
+          <figure class="media" data-zoom="assets/hoodie-brown.jpg">
+            <img src="assets/hoodie-brown.jpg" alt="Veste à capuche Brown" class="prod">
+          </figure>
+          <div class="meta">
+            <h3>Veste à capuche Brown</h3>
+            <div class="meta-row">
+              <span class="price">65&nbsp;€</span>
+              <select class="size"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select>
+              <button class="btn tiny add">Ajouter</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-id="white-camel" data-name="Veste blanche à col camel" data-img="assets/white-camel.jpg">
+          <figure class="media" data-zoom="assets/white-camel.jpg">
+            <img src="assets/white-camel.jpg" alt="Veste blanche à col camel" class="prod">
+          </figure>
+          <div class="meta">
+            <h3>Veste blanche à col camel</h3>
+            <div class="meta-row">
+              <span class="price">65&nbsp;€</span>
+              <select class="size"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select>
+              <button class="btn tiny add">Ajouter</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-id="khaki-arme" data-name="Veste kaki armé" data-img="assets/khaki-arme.jpg">
+          <figure class="media" data-zoom="assets/khaki-arme.jpg">
+            <img src="assets/khaki-arme.jpg" alt="Veste kaki armé" class="prod">
+          </figure>
+          <div class="meta">
+            <h3>Veste kaki armé</h3>
+            <div class="meta-row">
+              <span class="price">65&nbsp;€</span>
+              <select class="size"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select>
+              <button class="btn tiny add">Ajouter</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-id="black" data-name="Veste noire" data-img="assets/black.jpg">
+          <figure class="media" data-zoom="assets/black.jpg">
+            <img src="assets/black.jpg" alt="Veste noire" class="prod">
+          </figure>
+          <div class="meta">
+            <h3>Veste noire</h3>
+            <div class="meta-row">
+              <span class="price">65&nbsp;€</span>
+              <select class="size"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select>
+              <button class="btn tiny add">Ajouter</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-id="beige" data-name="Veste beige" data-img="assets/beige.jpg">
+          <figure class="media" data-zoom="assets/beige.jpg">
+            <img src="assets/beige.jpg" alt="Veste beige" class="prod">
+          </figure>
+          <div class="meta">
+            <h3>Veste beige</h3>
+            <div class="meta-row">
+              <span class="price">65&nbsp;€</span>
+              <select class="size"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select>
+              <button class="btn tiny add">Ajouter</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-id="khaki" data-name="Veste kaki" data-img="assets/khaki.jpg">
+          <figure class="media" data-zoom="assets/khaki.jpg">
+            <img src="assets/khaki.jpg" alt="Veste kaki" class="prod">
+          </figure>
+          <div class="meta">
+            <h3>Veste kaki</h3>
+            <div class="meta-row">
+              <span class="price">65&nbsp;€</span>
+              <select class="size"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select>
+              <button class="btn tiny add">Ajouter</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact container">
+      <div class="contact-row">
+        <a class="contact-card tel" href="tel:+33631456649">
+          <span>06&nbsp;31&nbsp;45&nbsp;66&nbsp;49</span>
+          <small>Appeler / SMS</small>
+        </a>
+        <a class="contact-card wa" href="https://wa.me/33631456649" target="_blank" rel="noopener">
+          <span>WhatsApp</span>
+          <small>Message direct</small>
+        </a>
+        <div class="contact-card note">
+          <span>Paiement</span>
+          <small>Virement · Cash · Crypto · Carte (Stripe)</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Monmignon clothes</p>
+      <p><button class="cart-btn ghost" id="openCartFooter">Voir le panier</button></p>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <strong>Panier</strong>
+      <button class="close" id="closeCart" aria-label="Fermer">×</button>
+    </div>
+    <div class="drawer-body">
+      <ul class="cart-list" id="cartList"></ul>
+      <div class="cart-empty" id="cartEmpty">Votre panier est vide.</div>
+    </div>
+    <div class="drawer-foot">
+      <div class="row">
+        <span>Sous-total</span>
+        <strong id="cartTotal">0 €</strong>
+      </div>
+      <p class="muted">Prix unique: 65 € / article. Livraison communiquée après paiement.</p>
+      <button class="btn btn-primary full" id="checkoutBtn">Payer avec Stripe</button>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="close" aria-label="Fermer">×</button>
+    <button class="lb-prev" aria-label="Précédent">‹</button>
+    <img class="lb-img" alt="Agrandissement produit" />
+    <button class="lb-next" aria-label="Suivant">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
